@@ -42,6 +42,6 @@ Each word-level training notebook also evaluates its model at the end.
 - Keypoints, metadata and documentation: https://doi.org/10.5281/zenodo.25716627
 - Videos (restricted, on request): https://doi.org/10.5281/zenodo.25695194
 
-## Licence
+## License
 
 The code is released under the [MIT License](LICENSE).
