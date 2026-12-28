@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-05-22T17:01:49",
+  "model": "TCN Prototypical Network (keypoints, top-200 classes)",
+  "n_classes": 200,
+  "n_train": 1520,
+  "n_test": 382,
+  "metrics": {
+    "top1_accuracy": 0.27225130890052357,
+    "top5_accuracy": 0.5549738219895288,
+    "macro_f1": 0.17703602440444544,
+    "weighted_f1": 0.25626345731057776,
+    "macro_precision": 0.18134920634920634,
+    "macro_recall": 0.20760233918128654
+  },
+  "config": {
+    "FEATURE_DIM": 306,
+    "EMBED_DIM": 512,
+    "TCN_FILTERS": 128,
+    "TCN_KERNEL_SIZE": 3,
+    "TCN_DILATIONS": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "TCN_BLOCKS": 2,
+    "DROPOUT_RATE": 0.3,
+    "N_WAY": 50,
+    "K_SHOT": 2,
+    "N_QUERY": 1,
+    "N_EPISODES": 200,
+    "EPOCHS": 150,
+    "eval_aug_copies": 30
+  }
+}
